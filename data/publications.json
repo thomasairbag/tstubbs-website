@@ -13,7 +13,7 @@
       "working-papers": 4,
       "media": 20
     },
-    "zotero_version": 82662
+    "zotero_version": 109314
   },
   "items": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "key": "2IIXQCB7",
-      "version": 82640,
+      "version": 108948,
       "type": "journalArticle",
       "section": "articles",
       "year": "2026",
@@ -72,7 +72,7 @@
     },
     {
       "key": "PGMMFTM7",
-      "version": 82662,
+      "version": 108936,
       "type": "report",
       "section": "policy-reports",
       "year": "2026",
@@ -105,7 +105,7 @@
     },
     {
       "key": "72BCJH9D",
-      "version": 58468,
+      "version": 109314,
       "type": "report",
       "section": "policy-reports",
       "year": "2026",
@@ -132,6 +132,12 @@
       "venue": "Oxfam International",
       "report_type": "Oxfam Briefing Paper",
       "doi": "10.21201/2026.000127",
+      "cited_in": [
+        {
+          "text": "UN General Assembly (2026). Right to education: Report of the Special Rapporteur on the right to education (A/81/216)",
+          "url": "https://docs.un.org/en/A/81/216"
+        }
+      ],
       "citation": "Abdo, N., Kentikelenis, A., &amp; Stubbs, T. (2026). <i>Time to walk the talk: The IMF&#x2019;s tax advice, 2022-2024<\/i> [Oxfam Briefing Paper]. Oxfam International. https://doi.org/10.21201/2026.000127",
       "site_tags": [],
       "pdf": "files/publications/72BCJH9D.pdf"
@@ -180,7 +186,7 @@
     },
     {
       "key": "XQ7NW3ZS",
-      "version": 82626,
+      "version": 108935,
       "type": "book",
       "section": "books",
       "year": "2025",
@@ -277,7 +283,7 @@
     },
     {
       "key": "RZLLKTKQ",
-      "version": 79095,
+      "version": 109246,
       "type": "journalArticle",
       "section": "articles",
       "year": "2024",
@@ -308,6 +314,10 @@
         {
           "text": "IMF Independent Evaluation Office (2025). IMF Advice on Fiscal Policy — Selected Issues (BP/25-01/04)",
           "url": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/12-16-2025-imf-advice-on-fiscal-policy/fp-bp4-fiscal-policy-advice-selected-issues.pdf"
+        },
+        {
+          "text": "UN Economic Commission for Africa (2025). Macroeconomic and social developments in Eastern Africa 2025: Business development for a more resilient regional economy",
+          "url": "https://hdl.handle.net/10855/25628"
         }
       ],
       "citation": "Kentikelenis, A., &amp; Stubbs, T. (2024). Social protection and the International Monetary Fund: Promise versus performance. <i>Globalization &amp; Health<\/i>, <i>20<\/i>(1), 41. https://doi.org/10.1186/s12992-024-01045-9",
@@ -451,7 +461,7 @@
     },
     {
       "key": "35BRDWQL",
-      "version": 79073,
+      "version": 83173,
       "type": "report",
       "section": "policy-reports",
       "year": "2023",
@@ -479,7 +489,7 @@
     },
     {
       "key": "JTRH83D5",
-      "version": 81988,
+      "version": 109242,
       "type": "report",
       "section": "policy-reports",
       "year": "2023",
@@ -509,6 +519,22 @@
         {
           "text": "International Monetary Fund (2025). Social Spending Targets in IMF-Supported Programs in Sub-Saharan Africa (DP 2025/005)",
           "url": "https://www.elibrary.imf.org/view/journals/087/2025/005/article-A001-en.xml"
+        },
+        {
+          "text": "UN General Assembly (2026). Right to education: Report of the Special Rapporteur on the right to education (A/81/216)",
+          "url": "https://docs.un.org/en/A/81/216"
+        },
+        {
+          "text": "UNAIDS (2024). Domestic revenues, debt relief and development aid: Transformative pathways for ending AIDS by 2030 (report on Western and Central Africa)",
+          "url": "https://www.unaids.org/en/resources/documents/2024/domestic-revenues-debt-relief-development-aid-wca"
+        },
+        {
+          "text": "National Diet Library, Japan (2024). Reforming the International Monetary Fund (Issue Brief No. 1288, in Japanese)",
+          "url": "https://doi.org/10.11501/13729348"
+        },
+        {
+          "text": "UN General Assembly (2023). Subregional Centre for Human Rights and Democracy in Central Africa: Report of the Secretary-General (A/78/298)",
+          "url": "https://docs.un.org/en/A/78/298"
         }
       ],
       "citation": "Kentikelenis, A., &amp; Stubbs, T. (2023). <i>IMF social spending floors: A fig leaf for austerity?<\/i> [Oxfam Briefing Paper]. Oxfam International. https://doi.org/10.21201/2023.621495",
@@ -517,7 +543,7 @@
     },
     {
       "key": "JIIEA2SM",
-      "version": 82625,
+      "version": 109241,
       "type": "book",
       "section": "books",
       "year": "2023",
@@ -547,6 +573,34 @@
         {
           "text": "IMF Independent Evaluation Office (2025). The IMF’s Fiscal Policy Advice to Emerging Market and Middle-Income Economies (BP/25-01/02)",
           "url": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/12-16-2025-imf-advice-on-fiscal-policy/fp-bp2-fiscal-policy-advice-to-emmies.pdf"
+        },
+        {
+          "text": "United Nations Development Programme (2026). Who Pays the Price? Gender Inequality and Sovereign Debt",
+          "url": "https://www.undp.org/publications/who-pays-price-gender-inequality-and-sovereign-debt"
+        },
+        {
+          "text": "UNAIDS (2025). Breaking the inequality-pandemic cycle: Building true health security (Global Council on Inequality, AIDS and Pandemics)",
+          "url": "https://www.unaids.org/en/resources/documents/2025/breaking-inequality-pandemic-cycle"
+        },
+        {
+          "text": "UN Permanent Forum on Indigenous Issues (2025). International financial architecture and the rights of Indigenous Peoples: Note by the Secretariat (E/C.19/2025/3)",
+          "url": "https://docs.un.org/en/E/C.19/2025/3"
+        },
+        {
+          "text": "United Nations University International Institute for Global Health (2025). Private Financial Actors and Financialisation in Global Health",
+          "url": "https://collections.unu.edu/view/UNU:10084"
+        },
+        {
+          "text": "International Labour Organization (2024). Making social protection work for gender equality: What does it look like? How do we get there? (Working Paper No. 132)",
+          "url": "https://www.ilo.org/publications/making-social-protection-work-gender-equality-what-does-it-look-how-do-we"
+        },
+        {
+          "text": "International Labour Organization (2024). World Social Protection Report 2024–26: Universal social protection for climate action and a just transition",
+          "url": "https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2024-26-universal-social-protection-climate"
+        },
+        {
+          "text": "European Observatory on Health Systems and Policies (2024). Everything you always wanted to know about European Union health policies but were afraid to ask (fourth, revised edition)",
+          "url": "https://eurohealthobservatory.who.int/publications/i/everything-you-always-wanted-to-know-about-european-union-health-policies-but-were-afraid-to-ask-fourth-revised"
         }
       ],
       "citation": "Kentikelenis, A., &amp; Stubbs, T. (2023). <i>A Thousand Cuts: Social Protection in the Age of Austerity<\/i>. Oxford University Press. https://doi.org/10.1093/oso/9780190637736.001.0001",
@@ -588,7 +642,7 @@
     },
     {
       "key": "PLN3F8VS",
-      "version": 81738,
+      "version": 109244,
       "type": "journalArticle",
       "section": "articles",
       "year": "2023",
@@ -627,8 +681,8 @@
       "url": "https://gh.bmj.com/content/8/2/e011620",
       "cited_in": [
         {
-          "text": "World Health Organization (2026). World Report on the Social Determinants of Health Equity (Spanish edition)",
-          "url": "https://apps.who.int/iris/handle/10665/387962"
+          "text": "World Health Organization (2025). World report on social determinants of health equity",
+          "url": "https://www.who.int/publications/i/item/9789240107588"
         },
         {
           "text": "United Nations University International Institute for Global Health (2026). Rapid evidence review on gender-responsive/-transformative interventions in HIV, TB and malaria programmes",
@@ -703,7 +757,7 @@
     },
     {
       "key": "XFVLL265",
-      "version": 66261,
+      "version": 109038,
       "type": "report",
       "section": "policy-reports",
       "year": "2022",
@@ -737,7 +791,7 @@
     },
     {
       "key": "HEDA5ZVA",
-      "version": 81733,
+      "version": 109035,
       "type": "journalArticle",
       "section": "articles",
       "year": "2022",
@@ -776,7 +830,7 @@
     },
     {
       "key": "S6ZY4LQ4",
-      "version": 79052,
+      "version": 106351,
       "type": "bookSection",
       "section": "chapters",
       "year": "2022",
@@ -813,7 +867,7 @@
     },
     {
       "key": "3IZ6SBKF",
-      "version": 81729,
+      "version": 109264,
       "type": "journalArticle",
       "section": "articles",
       "year": "2022",
@@ -853,7 +907,7 @@
     },
     {
       "key": "C8KN5BKT",
-      "version": 52116,
+      "version": 106287,
       "type": "bookSection",
       "section": "chapters",
       "year": "2022",
@@ -895,7 +949,7 @@
     },
     {
       "key": "54ZMM9C3",
-      "version": 79071,
+      "version": 83172,
       "type": "report",
       "section": "policy-reports",
       "year": "2022",
@@ -923,7 +977,7 @@
     },
     {
       "key": "TV2ZSPGZ",
-      "version": 81741,
+      "version": 107686,
       "type": "journalArticle",
       "section": "articles",
       "year": "2022",
@@ -1026,7 +1080,7 @@
     },
     {
       "key": "7BT798KL",
-      "version": 82367,
+      "version": 109263,
       "type": "journalArticle",
       "section": "articles",
       "year": "2022",
@@ -1067,7 +1121,7 @@
     },
     {
       "key": "9KYC7VPU",
-      "version": 79069,
+      "version": 108175,
       "type": "report",
       "section": "policy-reports",
       "year": "2021",
@@ -1095,7 +1149,7 @@
     },
     {
       "key": "KR6GQQRT",
-      "version": 79070,
+      "version": 108404,
       "type": "report",
       "section": "policy-reports",
       "year": "2021",
@@ -1149,7 +1203,7 @@
     },
     {
       "key": "ZEWCIHMQ",
-      "version": 79102,
+      "version": 107960,
       "type": "journalArticle",
       "section": "articles",
       "year": "2021",
@@ -1210,7 +1264,7 @@
     },
     {
       "key": "VPHQ9P5P",
-      "version": 82646,
+      "version": 108954,
       "type": "journalArticle",
       "section": "articles",
       "year": "2021",
@@ -1291,7 +1345,7 @@
     },
     {
       "key": "8TFSRNBC",
-      "version": 25939,
+      "version": 106737,
       "type": "journalArticle",
       "section": "articles",
       "year": "2021",
@@ -1318,7 +1372,7 @@
     },
     {
       "key": "QTVQU4XM",
-      "version": 79089,
+      "version": 109245,
       "type": "report",
       "section": "working-papers",
       "year": "2021",
@@ -1351,13 +1405,19 @@
       "report_type": "GEGI Working Paper",
       "report_number": "46",
       "url": "https://www.bu.edu/gdp/2021/04/02/poverty-inequality-and-the-imf-how-austerity-hurts-the-poor-and-widens-inequality/",
+      "cited_in": [
+        {
+          "text": "National Diet Library, Japan (2024). Reforming the International Monetary Fund (Issue Brief No. 1288, in Japanese)",
+          "url": "https://doi.org/10.11501/13729348"
+        }
+      ],
       "citation": "Stubbs, T., Kentikelenis, A., Ray, R., &amp; Gallagher, K. P. (2021). <i>Poverty, inequality, and the International Monetary Fund: How austerity hurts the poor and widens inequality<\/i> (GEGI Working Paper No. 46). Global Development Policy Center. https://www.bu.edu/gdp/2021/04/02/poverty-inequality-and-the-imf-how-austerity-hurts-the-poor-and-widens-inequality/",
       "site_tags": ["working-paper"],
       "pdf": "files/publications/QTVQU4XM.pdf"
     },
     {
       "key": "GT5MEQQU",
-      "version": 82366,
+      "version": 107104,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1397,7 +1457,7 @@
     },
     {
       "key": "2N2KVB3Z",
-      "version": 81726,
+      "version": 109239,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1437,6 +1497,10 @@
         {
           "text": "Office of the UN High Commissioner for Human Rights (2021). Looking back to look ahead: A rights-based approach to social protection in the post-COVID-19 economic recovery",
           "url": "https://www.ohchr.org/en/documents/thematic-reports/looking-back-look-ahead-rights-based-approach-social-protection-post"
+        },
+        {
+          "text": "Asian Development Bank (2025). Expanding Fiscal Space for Gender Equality and Women’s Economic Empowerment in Pacific Island Countries: A Gender Analysis of Tax Policies, Tax Administration, and Public Spending",
+          "url": "https://www.adb.org/publications/fiscal-space-gender-equality-pacific"
         }
       ],
       "citation": "Reinsberg, B., Stubbs, T., &amp; Kentikelenis, A. (2020). Taxing the people, not trade: The International Monetary Fund and the structure of taxation in developing countries. <i>Studies in Comparative International Development<\/i>, <i>55<\/i>(3), 278&#x2013;304. https://doi.org/10.1007/s12116-020-09307-4",
@@ -1445,7 +1509,7 @@
     },
     {
       "key": "TD7WKTIJ",
-      "version": 79086,
+      "version": 107659,
       "type": "journalArticle",
       "section": "commentaries",
       "year": "2020",
@@ -1545,7 +1609,7 @@
     },
     {
       "key": "A553FGGN",
-      "version": 82647,
+      "version": 109011,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1598,7 +1662,7 @@
     },
     {
       "key": "NGQ8ZRZI",
-      "version": 81736,
+      "version": 107419,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1737,7 +1801,7 @@
     },
     {
       "key": "7QA64EKC",
-      "version": 81731,
+      "version": 106677,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1782,7 +1846,7 @@
     },
     {
       "key": "2U8LXZZ9",
-      "version": 81727,
+      "version": 106431,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1867,7 +1931,7 @@
     },
     {
       "key": "FKCRPQ99",
-      "version": 51073,
+      "version": 107047,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1910,7 +1974,7 @@
     },
     {
       "key": "PGUJU5KF",
-      "version": 82638,
+      "version": 108943,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1959,7 +2023,7 @@
     },
     {
       "key": "8VQJYLUG",
-      "version": 79090,
+      "version": 108158,
       "type": "report",
       "section": "working-papers",
       "year": "2019",
@@ -2003,7 +2067,7 @@
     },
     {
       "key": "F99VYL72",
-      "version": 79083,
+      "version": 108289,
       "type": "report",
       "section": "policy-reports",
       "year": "2019",
@@ -2087,7 +2151,7 @@
     },
     {
       "key": "2E3EMWWY",
-      "version": 81725,
+      "version": 109049,
       "type": "journalArticle",
       "section": "commentaries",
       "year": "2018",
@@ -2137,7 +2201,7 @@
     },
     {
       "key": "R4UB9B3W",
-      "version": 79111,
+      "version": 106345,
       "type": "bookSection",
       "section": "chapters",
       "year": "2018",
@@ -2180,7 +2244,7 @@
     },
     {
       "key": "MRUAF3AS",
-      "version": 79092,
+      "version": 109243,
       "type": "report",
       "section": "working-papers",
       "year": "2018",
@@ -2213,13 +2277,19 @@
       "report_type": "PERI Working Paper",
       "report_number": "452",
       "url": "https://peri.umass.edu/wp-content/uploads/joomla/images/publication/WP452_copy_1.pdf",
+      "cited_in": [
+        {
+          "text": "U4 Anti-Corruption Resource Centre (2018). Impact of structural adjustment programmes on corruption",
+          "url": "https://www.u4.no/publications/impact-of-structural-adjustment-programmes-on-corruption"
+        }
+      ],
       "citation": "Reinsberg, B., Kentikelenis, A., Stubbs, T., &amp; King, L. (2018). <i>How structural adjustment programs impact bureaucratic quality in developing countries<\/i> (PERI Working Paper No. 452). Political Economy Research Institute. https://peri.umass.edu/wp-content/uploads/joomla/images/publication/WP452_copy_1.pdf",
       "site_tags": ["working-paper"],
       "pdf": "files/publications/MRUAF3AS.pdf"
     },
     {
       "key": "24YG26BG",
-      "version": 79091,
+      "version": 108039,
       "type": "report",
       "section": "working-papers",
       "year": "2018",
@@ -2263,7 +2333,7 @@
     },
     {
       "key": "2K69BEJ6",
-      "version": 66644,
+      "version": 106415,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2291,7 +2361,7 @@
     },
     {
       "key": "WZG7WB58",
-      "version": 81744,
+      "version": 109247,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2342,6 +2412,10 @@
         {
           "text": "World Health Organization (2018). Gender, health and the 2030 agenda for sustainable development",
           "url": "https://apps.who.int/iris/handle/10665/275077"
+        },
+        {
+          "text": "United Nations Development Programme (2026). Who Pays the Price? Gender Inequality and Sovereign Debt",
+          "url": "https://www.undp.org/publications/who-pays-price-gender-inequality-and-sovereign-debt"
         }
       ],
       "citation": "Thomson, M., Kentikelenis, A., &amp; Stubbs, T. (2017). Structural adjustment programmes adversely affect vulnerable populations: A systematic-narrative review of their effect on child and maternal health. <i>Public Health Reviews<\/i>, <i>38<\/i>(1), 13. https://doi.org/10.1186/s40985-017-0059-2",
@@ -2423,7 +2497,7 @@
     },
     {
       "key": "ABH937R9",
-      "version": 81985,
+      "version": 106814,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2503,7 +2577,7 @@
     },
     {
       "key": "XHVMIVGE",
-      "version": 81745,
+      "version": 107870,
       "type": "journalArticle",
       "section": "commentaries",
       "year": "2017",
@@ -2582,7 +2656,7 @@
     },
     {
       "key": "26MTXZ23",
-      "version": 81748,
+      "version": 109238,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2646,8 +2720,8 @@
           "url": "https://www.elibrary.imf.org/view/journals/087/2025/005/article-A001-en.xml"
         },
         {
-          "text": "World Health Organization (2026). World Report on the Social Determinants of Health Equity (Spanish edition)",
-          "url": "https://apps.who.int/iris/handle/10665/387962"
+          "text": "World Health Organization (2025). World report on social determinants of health equity",
+          "url": "https://www.who.int/publications/i/item/9789240107588"
         },
         {
           "text": "World Health Organization (2023). Health for All: Transforming economies to deliver what matters (final report of the WHO Council on the Economics of Health for All)",
@@ -2684,7 +2758,7 @@
     },
     {
       "key": "KWJUKIKU",
-      "version": 79056,
+      "version": 106319,
       "type": "bookSection",
       "section": "chapters",
       "year": "2017",
@@ -2741,7 +2815,7 @@
     },
     {
       "key": "WXNEZC83",
-      "version": 79055,
+      "version": 106377,
       "type": "bookSection",
       "section": "chapters",
       "year": "2017",
@@ -2803,7 +2877,7 @@
     },
     {
       "key": "2YHZR4GZ",
-      "version": 82627,
+      "version": 109240,
       "type": "journalArticle",
       "section": "articles",
       "year": "2016",
@@ -2938,6 +3012,14 @@
         {
           "text": "IMF Independent Evaluation Office (2017). External Perspectives of the IMF and Social Protection (BD/17-01/02)",
           "url": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/07-24-2017-the-imf-and-social-protection/sp-bd2-external-perspectives-of-the-imf-and-social-protection-web.pdf"
+        },
+        {
+          "text": "World Health Organization (2025). World report on social determinants of health equity",
+          "url": "https://www.who.int/publications/i/item/9789240107588"
+        },
+        {
+          "text": "United Nations Development Programme (2026). Who Pays the Price? Gender Inequality and Sovereign Debt",
+          "url": "https://www.undp.org/publications/who-pays-price-gender-inequality-and-sovereign-debt"
         }
       ],
       "citation": "Kentikelenis, A., Stubbs, T., &amp; King, L. (2016). IMF conditionality and development policy space, 1985&#x2013;2014. <i>Review of International Political Economy<\/i>, <i>23<\/i>(4), 543&#x2013;582. https://doi.org/10.1080/09692290.2016.1174953",
@@ -3039,7 +3121,7 @@
     },
     {
       "key": "TKF5WVKG",
-      "version": 81989,
+      "version": 107667,
       "type": "journalArticle",
       "section": "articles",
       "year": "2016",
@@ -3120,7 +3202,7 @@
     },
     {
       "key": "BN3FZ9S9",
-      "version": 28918,
+      "version": 106879,
       "type": "journalArticle",
       "section": "articles",
       "year": "2016",
@@ -3148,7 +3230,7 @@
     },
     {
       "key": "U3BX2L5I",
-      "version": 81742,
+      "version": 109036,
       "type": "journalArticle",
       "section": "articles",
       "year": "2015",
@@ -3203,7 +3285,7 @@
     },
     {
       "key": "QGAX2E67",
-      "version": 79057,
+      "version": 106342,
       "type": "bookSection",
       "section": "chapters",
       "year": "2015",
@@ -3261,7 +3343,7 @@
     },
     {
       "key": "GEKB57HY",
-      "version": 66435,
+      "version": 107083,
       "type": "journalArticle",
       "section": "articles",
       "year": "2014",
@@ -3294,7 +3376,7 @@
     },
     {
       "key": "TCWUWVKT",
-      "version": 54451,
+      "version": 107658,
       "type": "journalArticle",
       "section": "articles",
       "year": "2011",
