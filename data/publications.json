@@ -13,7 +13,7 @@
       "working-papers": 4,
       "media": 20
     },
-    "zotero_version": 109314
+    "zotero_version": 109323
   },
   "items": [
     {
@@ -489,7 +489,7 @@
     },
     {
       "key": "JTRH83D5",
-      "version": 109242,
+      "version": 109323,
       "type": "report",
       "section": "policy-reports",
       "year": "2023",
@@ -535,6 +535,10 @@
         {
           "text": "UN General Assembly (2023). Subregional Centre for Human Rights and Democracy in Central Africa: Report of the Secretary-General (A/78/298)",
           "url": "https://docs.un.org/en/A/78/298"
+        },
+        {
+          "text": "IMF Independent Evaluation Office (2025). The IMF’s Fiscal Policy Advice to Emerging Market and Middle-Income Economies (BP/25-01/02)",
+          "url": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/12-16-2025-imf-advice-on-fiscal-policy/fp-bp2-fiscal-policy-advice-to-emmies.pdf"
         }
       ],
       "citation": "Kentikelenis, A., &amp; Stubbs, T. (2023). <i>IMF social spending floors: A fig leaf for austerity?<\/i> [Oxfam Briefing Paper]. Oxfam International. https://doi.org/10.21201/2023.621495",
