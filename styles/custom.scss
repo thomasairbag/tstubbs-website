@@ -346,7 +346,7 @@ h3 {
 }
 
 .pub-note,
-.pub-cited {
+.pub-fold {
   font-size: 0.85rem;
   line-height: 1.5;
   color: $ts-muted;
@@ -361,29 +361,24 @@ h3 {
   margin: 0 0.25rem 0 0;
 }
 
-.pub-cited {
-  .pub-note-label {
-    margin-bottom: 0.1rem;
+// "Commentary" and "Cited in" fold away whole under their label, as on Books
+// (Thomas, 21 December 2026).
+.pub-fold {
+  summary {
+    font-weight: 600;
+    color: $ts-accent;
+    cursor: pointer;
+    width: fit-content;
   }
 
   ul {
     list-style: none;
-    margin: 0;
+    margin: 0.1rem 0 0.2rem;
     padding: 0;
   }
 
   li {
     margin: 0.1rem 0;
-  }
-
-  details {
-    margin-top: 0.1rem;
-  }
-
-  summary {
-    color: $ts-accent;
-    cursor: pointer;
-    width: fit-content;
   }
 }
 

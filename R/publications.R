@@ -4,8 +4,8 @@
 # data/publications.json, which R/refresh-publications.R writes from Zotero,
 # and print HTML. Nothing about a publication is typed here: each entry is
 # Zotero's APA citation, with the title linked to the DOI or address, buttons
-# for the PDF, DOI or link, and replication data, and any Award and "Cited in"
-# lines from the item's Extra field (plan Sections 5 and 6).
+# for the PDF, DOI or link, and replication data, and any Award, "Commentary",
+# and "Cited in" lines from the item's Extra field (plan Sections 5 and 6).
 #
 # In a page (pages run from the project folder; execute-dir in _quarto.yml):
 #
@@ -32,9 +32,6 @@
 suppressPackageStartupMessages(library(jsonlite))
 
 pub_data <- fromJSON("data/publications.json", simplifyVector = FALSE)$items
-
-# How many "Cited in" lines show before the rest fold away under "more".
-cited_shown <- 3
 
 esc <- function(x) htmltools::htmlEscape(x)
 
@@ -118,28 +115,29 @@ cited_year <- function(ci) {
   if (length(y)) as.integer(gsub("\\D", "", y)) else 0L
 }
 
+# "Commentary" (published commentaries on the work) and "Cited in" each fold
+# away whole under their label, however few lines they hold, as on Books
+# (Thomas, 21 December 2026).
+pub_fold <- function(label, lines) {
+  paste0('<details class="pub-fold"><summary>', label, "</summary><ul>",
+         paste(lines, collapse = ""), "</ul></details>")
+}
+
 pub_notes <- function(x) {
   out <- character()
   for (a in unlist(x$awards)) {
     out <- c(out, paste0('<p class="pub-note"><span class="pub-note-label"><i class="bi bi-award" aria-hidden="true"></i> Award</span> ',
                          esc(a), "</p>"))
   }
+  co <- x$commentary
+  if (length(co)) {
+    co <- co[order(vapply(co, cited_year, 0L))]    # oldest first
+    out <- c(out, pub_fold("Commentary", vapply(co, cited_item, "")))
+  }
   ci <- x$cited_in
   if (length(ci)) {
     ci <- ci[order(-vapply(ci, cited_year, 0L))]   # newest first
-    items <- vapply(ci, cited_item, "")
-    # Fold only when it hides two or more; one more line is simply shown.
-    n_show <- if (length(items) <= cited_shown + 1) length(items) else cited_shown
-    shown <- head(items, n_show)
-    more <- items[-seq_len(n_show)]
-    html <- paste0('<div class="pub-cited"><p class="pub-note-label">Cited in</p><ul>',
-                   paste(shown, collapse = ""), "</ul>")
-    if (length(more)) {
-      html <- paste0(html, "<details><summary>", length(more), " more policy document",
-                     if (length(more) > 1) "s", "</summary><ul>",
-                     paste(more, collapse = ""), "</ul></details>")
-    }
-    out <- c(out, paste0(html, "</div>"))
+    out <- c(out, pub_fold("Cited in", vapply(ci, cited_item, "")))
   }
   paste(out, collapse = "")
 }

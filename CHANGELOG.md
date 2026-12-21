@@ -6,6 +6,11 @@ One entry per change to the site's pages, design, or set-up, newest first. New p
 
 Nothing yet.
 
+## 21 December 2026: "Cited in" folds, and "Commentary"
+
+- Academic Writing and Policy & Advisory: "Cited in" now folds away whole under its label, as on Books, however many lines it holds; before, three lines showed and the rest folded.
+- Academic Writing: a "Commentary" fold, above "Cited in", names a published commentary on the work, from a new `site-commented:` line in the item's Extra field in Zotero. Two articles have one: *Social protection and the International Monetary Fund* (James Pfeiffer, 2025) and *The impact of IMF conditionality on government health expenditure* (Sanjeev Gupta, 2017).
+
 ## 17 November 2026: the rebuilt site goes live
 
 The first release of tstubbs.net as a static Quarto site on GitHub Pages, replacing the Owlstown site at www.tstubbs.net. Its source, with full history, is in the public repository thomasairbag/tstubbs-website.

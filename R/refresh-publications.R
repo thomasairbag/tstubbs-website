@@ -37,6 +37,13 @@
 #          "site-cited: <text> <address>"
 #                                   a prominent document citing the work, shown
 #                                   under "Cited in"; one line each, address last
+#          "site-commented: <text> <address>"
+#                                   a published commentary on the work, shown
+#                                   under "Commentary"; one line each, address
+#                                   last. ("site: commentary" is the tag for
+#                                   Thomas's own commentaries, hence the name.)
+#                                   Zotero's "Related" links are not published,
+#                                   so a related item alone does not reach the site.
 #   There are no research-theme tags (decision 14) and no featured items.
 #
 #   Zotero publishes the Extra field of My Publications items but not their
@@ -69,7 +76,7 @@ settings <- list(
 )
 
 known_site_tags  <- c("commentary", "working-paper", "media")
-known_extra_keys <- c("data", "award", "cited")
+known_extra_keys <- c("data", "award", "cited", "commented")
 section_order    <- c("books", "articles", "commentaries", "chapters",
                       "policy-reports", "working-papers", "media", "unplaced")
 
@@ -246,6 +253,7 @@ items <- lapply(raw, function(it) {
     url           = d$url,
     data          = extra$values$data[1],
     awards        = if (length(extra$values$award)) I(extra$values$award),
+    commentary    = if (length(extra$values$commented)) lapply(extra$values$commented, split_cited),
     cited_in      = if (length(extra$values$cited)) lapply(extra$values$cited, split_cited),
     citation      = citation_html(it$bib)
   ))
@@ -448,6 +456,9 @@ flag("Items with no section (unexpected item type)",
 no_url_cited <- unlist(lapply(items, function(x) vapply(x$cited_in %or% list(), function(ci)
   if (is.null(ci$url)) paste0(line_for(x), "  <- ", ci$text) else NA_character_, "")))
 flag("site-cited lines without an address at the end", no_url_cited[!is.na(no_url_cited)])
+no_url_commented <- unlist(lapply(items, function(x) vapply(x$commentary %or% list(), function(co)
+  if (is.null(co$url)) paste0(line_for(x), "  <- ", co$text) else NA_character_, "")))
+flag("site-commented lines without an address at the end", no_url_commented[!is.na(no_url_commented)])
 flag(paste0("PDFs in ", settings$pdf_dir, " not used by any item (not deleted)"), orphans)
 
 flag("The CV in Dropbox is not a PDF, so the site's CV was not replaced",

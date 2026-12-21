@@ -13,12 +13,12 @@
       "working-papers": 4,
       "media": 20
     },
-    "zotero_version": 109323
+    "zotero_version": 111063
   },
   "items": [
     {
       "key": "3YNTBHX5",
-      "version": 82368,
+      "version": 110534,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2026",
@@ -44,7 +44,7 @@
     },
     {
       "key": "2IIXQCB7",
-      "version": 108948,
+      "version": 109787,
       "type": "journalArticle",
       "section": "articles",
       "year": "2026",
@@ -72,7 +72,7 @@
     },
     {
       "key": "PGMMFTM7",
-      "version": 108936,
+      "version": 109778,
       "type": "report",
       "section": "policy-reports",
       "year": "2026",
@@ -105,7 +105,7 @@
     },
     {
       "key": "72BCJH9D",
-      "version": 109314,
+      "version": 110537,
       "type": "report",
       "section": "policy-reports",
       "year": "2026",
@@ -144,7 +144,7 @@
     },
     {
       "key": "FNST6FDY",
-      "version": 81986,
+      "version": 110557,
       "type": "report",
       "section": "policy-reports",
       "year": "2025",
@@ -186,7 +186,7 @@
     },
     {
       "key": "XQ7NW3ZS",
-      "version": 108935,
+      "version": 110138,
       "type": "book",
       "section": "books",
       "year": "2025",
@@ -214,7 +214,7 @@
     },
     {
       "key": "SJYUBY3D",
-      "version": 81739,
+      "version": 110554,
       "type": "journalArticle",
       "section": "articles",
       "year": "2025",
@@ -249,7 +249,7 @@
     },
     {
       "key": "TMN4JIG9",
-      "version": 81990,
+      "version": 110553,
       "type": "report",
       "section": "policy-reports",
       "year": "2024",
@@ -283,7 +283,7 @@
     },
     {
       "key": "RZLLKTKQ",
-      "version": 109246,
+      "version": 111063,
       "type": "journalArticle",
       "section": "articles",
       "year": "2024",
@@ -306,6 +306,12 @@
       "doi": "10.1186/s12992-024-01045-9",
       "url": "https://globalizationandhealth.biomedcentral.com/articles/10.1186/s12992-024-01045-9",
       "data": "https://doi.org/10.7910/DVN/KVVFV1",
+      "commentary": [
+        {
+          "text": "James Pfeiffer (2025). Commentary on “Social protection and the International Monetary Fund: promise versus performance” by Alexander Kentikelenis and Thomas Stubbs (Globalization & Health)",
+          "url": "https://doi.org/10.1186/s12992-024-01081-5"
+        }
+      ],
       "cited_in": [
         {
           "text": "International Monetary Fund (2025). Social Spending Targets in IMF-Supported Programs in Sub-Saharan Africa (DP 2025/005)",
@@ -326,7 +332,7 @@
     },
     {
       "key": "Y29G9SDP",
-      "version": 78735,
+      "version": 110552,
       "type": "magazineArticle",
       "section": "media",
       "year": "2024",
@@ -352,7 +358,7 @@
     },
     {
       "key": "ICTFDMSD",
-      "version": 81987,
+      "version": 110551,
       "type": "report",
       "section": "policy-reports",
       "year": "2024",
@@ -386,7 +392,7 @@
     },
     {
       "key": "JZKHRYW9",
-      "version": 79051,
+      "version": 110545,
       "type": "bookSection",
       "section": "chapters",
       "year": "2024",
@@ -547,7 +553,7 @@
     },
     {
       "key": "JIIEA2SM",
-      "version": 109241,
+      "version": 110134,
       "type": "book",
       "section": "books",
       "year": "2023",
@@ -735,7 +741,7 @@
     },
     {
       "key": "VMP3VVYH",
-      "version": 78756,
+      "version": 110558,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2022",
@@ -761,7 +767,7 @@
     },
     {
       "key": "XFVLL265",
-      "version": 109038,
+      "version": 110042,
       "type": "report",
       "section": "policy-reports",
       "year": "2022",
@@ -834,7 +840,7 @@
     },
     {
       "key": "S6ZY4LQ4",
-      "version": 106351,
+      "version": 110560,
       "type": "bookSection",
       "section": "chapters",
       "year": "2022",
@@ -953,7 +959,7 @@
     },
     {
       "key": "54ZMM9C3",
-      "version": 83172,
+      "version": 109953,
       "type": "report",
       "section": "policy-reports",
       "year": "2022",
@@ -1037,7 +1043,7 @@
     },
     {
       "key": "HA2JJDY3",
-      "version": 79053,
+      "version": 110220,
       "type": "bookSection",
       "section": "chapters",
       "year": "2022",
@@ -1084,7 +1090,7 @@
     },
     {
       "key": "7BT798KL",
-      "version": 109263,
+      "version": 110043,
       "type": "journalArticle",
       "section": "articles",
       "year": "2022",
@@ -1125,7 +1131,7 @@
     },
     {
       "key": "9KYC7VPU",
-      "version": 108175,
+      "version": 110547,
       "type": "report",
       "section": "policy-reports",
       "year": "2021",
@@ -1153,7 +1159,7 @@
     },
     {
       "key": "KR6GQQRT",
-      "version": 108404,
+      "version": 109572,
       "type": "report",
       "section": "policy-reports",
       "year": "2021",
@@ -1207,7 +1213,7 @@
     },
     {
       "key": "ZEWCIHMQ",
-      "version": 107960,
+      "version": 110562,
       "type": "journalArticle",
       "section": "articles",
       "year": "2021",
@@ -1513,7 +1519,7 @@
     },
     {
       "key": "TD7WKTIJ",
-      "version": 107659,
+      "version": 110546,
       "type": "journalArticle",
       "section": "commentaries",
       "year": "2020",
@@ -1587,7 +1593,7 @@
     },
     {
       "key": "7BN5A3TM",
-      "version": 78753,
+      "version": 110561,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2020",
@@ -1613,7 +1619,7 @@
     },
     {
       "key": "A553FGGN",
-      "version": 109011,
+      "version": 109791,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1666,7 +1672,7 @@
     },
     {
       "key": "NGQ8ZRZI",
-      "version": 107419,
+      "version": 110542,
       "type": "journalArticle",
       "section": "articles",
       "year": "2020",
@@ -1722,7 +1728,7 @@
     },
     {
       "key": "YH5IKAWL",
-      "version": 78752,
+      "version": 110559,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2019",
@@ -1774,7 +1780,7 @@
     },
     {
       "key": "3VX375N5",
-      "version": 78739,
+      "version": 110544,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2019",
@@ -1850,7 +1856,7 @@
     },
     {
       "key": "2U8LXZZ9",
-      "version": 106431,
+      "version": 110543,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1935,7 +1941,7 @@
     },
     {
       "key": "FKCRPQ99",
-      "version": 107047,
+      "version": 110541,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -1978,7 +1984,7 @@
     },
     {
       "key": "PGUJU5KF",
-      "version": 108943,
+      "version": 110135,
       "type": "journalArticle",
       "section": "articles",
       "year": "2019",
@@ -2027,7 +2033,7 @@
     },
     {
       "key": "8VQJYLUG",
-      "version": 108158,
+      "version": 110536,
       "type": "report",
       "section": "working-papers",
       "year": "2019",
@@ -2248,7 +2254,7 @@
     },
     {
       "key": "MRUAF3AS",
-      "version": 109243,
+      "version": 110563,
       "type": "report",
       "section": "working-papers",
       "year": "2018",
@@ -2293,7 +2299,7 @@
     },
     {
       "key": "24YG26BG",
-      "version": 108039,
+      "version": 110540,
       "type": "report",
       "section": "working-papers",
       "year": "2018",
@@ -2501,7 +2507,7 @@
     },
     {
       "key": "ABH937R9",
-      "version": 106814,
+      "version": 110539,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2660,7 +2666,7 @@
     },
     {
       "key": "26MTXZ23",
-      "version": 109238,
+      "version": 111062,
       "type": "journalArticle",
       "section": "articles",
       "year": "2017",
@@ -2698,6 +2704,12 @@
       "doi": "10.1016/j.socscimed.2016.12.016",
       "url": "http://linkinghub.elsevier.com/retrieve/pii/S0277953616306876",
       "data": "https://doi.org/10.7910/DVN/WBAKNS",
+      "commentary": [
+        {
+          "text": "Sanjeev Gupta (2017). Can a causal link be drawn? A commentary on “the impact of IMF conditionality on government health expenditure: A cross-national analysis of 16 West African nations” (Social Science & Medicine)",
+          "url": "https://doi.org/10.1016/j.socscimed.2017.03.022"
+        }
+      ],
       "cited_in": [
         {
           "text": "IMF Independent Evaluation Office (2017). External Perspectives of the IMF and Social Protection (BD/17-01/02)",
@@ -2762,7 +2774,7 @@
     },
     {
       "key": "KWJUKIKU",
-      "version": 106319,
+      "version": 110538,
       "type": "bookSection",
       "section": "chapters",
       "year": "2017",
@@ -3032,7 +3044,7 @@
     },
     {
       "key": "SW5TNIMY",
-      "version": 78743,
+      "version": 110549,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2016",
@@ -3063,7 +3075,7 @@
     },
     {
       "key": "KFXLVHAN",
-      "version": 78744,
+      "version": 110550,
       "type": "newspaperArticle",
       "section": "media",
       "year": "2016",
@@ -3206,7 +3218,7 @@
     },
     {
       "key": "BN3FZ9S9",
-      "version": 106879,
+      "version": 110555,
       "type": "journalArticle",
       "section": "articles",
       "year": "2016",
@@ -3316,7 +3328,7 @@
     },
     {
       "key": "7IUJRX9J",
-      "version": 78746,
+      "version": 110548,
       "type": "blogPost",
       "section": "media",
       "year": "2014",
@@ -3380,7 +3392,7 @@
     },
     {
       "key": "TCWUWVKT",
-      "version": 107658,
+      "version": 110556,
       "type": "journalArticle",
       "section": "articles",
       "year": "2011",
