@@ -22,8 +22,8 @@ body-classes: home
 # expertise, IMF Monitor line, and email come from data/site.yml; the books
 # and the latest publications from Zotero through data/publications.json
 # (R/publications.R). The four organisations in the introduction are those
-# of decision 13, written out so the sentence reads well; they match
-# data/policy-projects.yml.
+# of decision 13, written out so the sentence reads well; About names
+# the same four.
 source("R/publications.R")
 site <- yaml::read_yaml("data/site.yml")
 aff <- site$affiliations[[1]]

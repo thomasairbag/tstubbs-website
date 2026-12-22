@@ -30,9 +30,10 @@
 #
 # Zotero conventions (plan Section 3; decisions 3, 4, 6, 7, and 14)
 #   Tags   "site: commentary"       a journal commentary, not a research article
-#          "site: working-paper"    a report listed on Publications, not on Policy
+#          "site: working-paper"    a report listed on Academic Writing, not on
+#                                   Policy & Advisory
 #          "site: media"            a public-writing piece, shown on Media
-#   Extra  "site-data: <address>"   replication data, shown as a Data button
+#   Extra  "site-data: <address>"   replication data: a "Replication data" button
 #          "site-award: <text>"     an award for the work; one line per award
 #          "site-cited: <text> <address>"
 #                                   a prominent document citing the work, shown
@@ -411,7 +412,7 @@ if (is.null(previous)) {
   cat("  First run.\n")
 } else {
   prev  <- setNames(previous$items, vapply(previous$items, function(x) x$key, ""))
-  now   <- setNames(items, keys <- vapply(items, function(x) x$key, ""))
+  now   <- setNames(items, vapply(items, function(x) x$key, ""))
   added   <- setdiff(names(now), names(prev))
   removed <- setdiff(names(prev), names(now))
   changed <- Filter(function(k) !identical(as.numeric(prev[[k]]$version), as.numeric(now[[k]]$version)),

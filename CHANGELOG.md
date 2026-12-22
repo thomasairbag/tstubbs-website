@@ -4,7 +4,7 @@ One entry per change to the site's pages, design, or set-up, newest first. New p
 
 ## Unreleased
 
-Nothing yet.
+- About: Director of Undergraduate Education from 2022 to 2025, as in the CV of 19 November 2026 (the page said 2026).
 
 ## 21 December 2026: "Cited in" folds, and "Commentary"
 

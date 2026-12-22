@@ -252,29 +252,14 @@ h3 {
   max-width: 46rem;
 }
 
-.text-muted,
 .meta {
   color: $ts-muted !important;
 }
 
-// Visible marker for text still to be written. None may remain at launch.
-.draft-note {
-  margin: 1rem 0;
-  max-width: 46rem;
-  padding: 0.75rem 1rem;
-  border: 1px dashed $ts-muted;
-  border-radius: 0.25rem;
-  color: $ts-muted;
-  font-style: italic;
-
-  p:last-child {
-    margin-bottom: 0;
-  }
-}
-
 // Publication lists (R/publications.R), as in the approved mock-up: the year
 // in a left column beside its entries (stacked on phones), Zotero's citation
-// with the title linked, small pill buttons, then Award and "Cited in" lines.
+// with the title linked, small pill buttons, then the Award line and the
+// "Commentary" and "Cited in" folds.
 
 .pub-year {
   display: grid;
@@ -392,10 +377,8 @@ h3 {
   }
 }
 
-// Larger buttons for a page's main links, as the approved Home mock-up's
-// three buttons (.cta .btn there): the CV download now, Home's buttons at
-// Stage 5. "solid" is the filled oxblood button (page colour on oxblood,
-// 8.8:1).
+// Larger buttons for a page's main link: the CV download, on CV and About.
+// "solid" is the filled oxblood button (page colour on oxblood, 8.8:1).
 .cta {
   display: flex;
   flex-wrap: wrap;
@@ -500,7 +483,7 @@ h3 {
   border-top: 0;
 }
 
-// The enquiries line closing Policy & Advisory, as in the mock-up.
+// The enquiries line closing Home and Policy & Advisory, as in the mock-up.
 .enquiries {
   max-width: 46rem;
   margin-top: 2.5rem;

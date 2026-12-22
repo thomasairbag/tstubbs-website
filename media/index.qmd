@@ -9,7 +9,7 @@ description-meta: "Thomas Stubbs's public writing on the IMF, austerity, global 
 ```{r}
 #| include: false
 # Modelled on Kentikelenis's Media page (plan Section 5), as in the approved
-# mock-up: press enquiries, then the public writing by year. The 19 pieces
+# mock-up: press enquiries, then the public writing by year. The pieces
 # come from Zotero (the items tagged `site: media`, decision 3) through
 # data/publications.json (R/publications.R); the email address from
 # data/site.yml. No "Cited in" lines here (decision 6, amended: the 2016

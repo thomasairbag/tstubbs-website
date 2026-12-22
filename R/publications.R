@@ -17,17 +17,17 @@
 #   ```
 #
 # Functions
-#   pub_list(sections, by_year = TRUE, root = "../", heading = "h2")
+#   pub_list(sections, root = "../", heading = "h2")
 #                                                      entries under year headings
 #   pub_latest(n = 3, root = "")                       the n newest, for Home
 #   pub_keys(keys, root = "../")                       chosen items, for About
 #   pub_count(sections)                                how many items
-#   book_header(key, publisher, series, root = "../")  a book's title, line, buttons
+#   book_header(key, publisher, root = "../")          a book's title, line, buttons
 #   book_cited(key)                                    a book's "Cited in" lines
 #   book_card(key, cover, height, root = "")           a book's cover and line, for Home
 # `root` is the path from the page to the site's top folder ("../" for a page
 # one folder down, such as /publications/; "" for Home), so the PDF links work
-# at the staging address and at tstubbs.net alike.
+# whatever address the site is served from.
 
 suppressPackageStartupMessages(library(jsonlite))
 
@@ -118,9 +118,15 @@ cited_year <- function(ci) {
 # "Commentary" (published commentaries on the work) and "Cited in" each fold
 # away whole under their label, however few lines they hold, as on Books
 # (Thomas, 21 December 2026).
-pub_fold <- function(label, lines) {
-  paste0('<details class="pub-fold"><summary>', label, "</summary><ul>",
+pub_fold <- function(label, lines, class = "pub-fold") {
+  paste0('<details class="', class, '"><summary>', label, "</summary><ul>",
          paste(lines, collapse = ""), "</ul></details>")
+}
+
+# The documents citing a work, newest first.
+cited_fold <- function(ci, class = "pub-fold") {
+  ci <- ci[order(-vapply(ci, cited_year, 0L))]
+  pub_fold("Cited in", vapply(ci, cited_item, ""), class)
 }
 
 pub_notes <- function(x) {
@@ -134,11 +140,7 @@ pub_notes <- function(x) {
     co <- co[order(vapply(co, cited_year, 0L))]    # oldest first
     out <- c(out, pub_fold("Commentary", vapply(co, cited_item, "")))
   }
-  ci <- x$cited_in
-  if (length(ci)) {
-    ci <- ci[order(-vapply(ci, cited_year, 0L))]   # newest first
-    out <- c(out, pub_fold("Cited in", vapply(ci, cited_item, "")))
-  }
+  if (length(x$cited_in)) out <- c(out, cited_fold(x$cited_in))
   paste(out, collapse = "")
 }
 
@@ -154,12 +156,8 @@ pub_count <- function(sections) length(pub_items(sections))
 # `heading` is the level of the year headings: "h2" where the years are the
 # page's sections (Academic Writing), "h3" where they sit under a section
 # heading (Policy & Advisory, under "Policy reports").
-pub_list <- function(sections, by_year = TRUE, root = "../", heading = "h2") {
+pub_list <- function(sections, root = "../", heading = "h2") {
   items <- pub_items(sections)       # already newest first
-  if (!by_year) {
-    emit(vapply(items, pub_entry, "", root = root))
-    return(invisible())
-  }
   years <- unique(vapply(items, function(x) x$year, ""))
   emit(vapply(years, function(y) {
     in_year <- Filter(function(x) identical(x$year, y), items)
@@ -204,12 +202,11 @@ book_id <- function(x) {
   gsub("(^-|-$)", "", gsub("[^a-z0-9]+", "-", tolower(main)))
 }
 
-# `publisher` is the publisher's page for the book, linked from its name;
-# `series` is printed after it.
-book_header <- function(key, publisher = NULL, series = NULL, root = "../") {
+# `publisher` is the publisher's page for the book, linked from its name.
+book_header <- function(key, publisher = NULL, root = "../") {
   x <- pub_item(key)
   venue <- if (!is.null(publisher)) paste0('<a href="', esc(publisher), '">', esc(x$venue), "</a>") else esc(x$venue)
-  meta <- c(paste("With", esc(coauthors(x))), esc(x$year), venue, if (!is.null(series)) esc(series))
+  meta <- c(paste("With", esc(coauthors(x))), esc(x$year), venue)
   b <- character()
   # A book has a PDF only when it is open access (pdf_open_books in the
   # refresh script).
@@ -222,14 +219,11 @@ book_header <- function(key, publisher = NULL, series = NULL, root = "../") {
   invisible()
 }
 
-# On Books, "Cited in" folds away whole, like "Praise" and "Reviewed in"
-# (Thomas, 11 November 2026), rather than showing three lines.
+# On Books, "Cited in" takes the style of the "Praise" and "Reviewed in" folds
+# (.book-fold; Thomas, 11 November 2026).
 book_cited <- function(key) {
   ci <- pub_item(key)$cited_in
-  if (!length(ci)) return(invisible())
-  ci <- ci[order(-vapply(ci, cited_year, 0L))]   # newest first
-  emit(paste0('<details class="book-fold"><summary>Cited in</summary><ul>',
-              paste(vapply(ci, cited_item, ""), collapse = ""), "</ul></details>"))
+  if (length(ci)) emit(cited_fold(ci, class = "book-fold"))
   invisible()
 }
 

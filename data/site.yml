@@ -3,8 +3,9 @@
 # Facts about Thomas that several pages share. Edit them here, once.
 #
 # Drafted at Stage 1 (6 November 2026) from the Owlstown site, the October
-# 2026 CV, and the decisions in the plan's Section 9. A line beginning
-# "# CHECK" needs Thomas's answer before the site uses the entry below it.
+# 2026 CV, and the decisions in the plan's Section 9. The menu bar and footer
+# in _quarto.yml repeat the name, department, institution, email address, and
+# header profiles, so a change to one of those goes there too.
 
 name: Thomas Stubbs
 title: Professor of Global Political Economy
@@ -50,7 +51,8 @@ contact:
     - United Kingdom
 
 # Profile links, in the order the Contact page lists them. "header: true"
-# puts the icon in the menu bar next to the email icon (plan Section 5).
+# marks those that also have an icon in the menu bar; the icons themselves
+# are written in _quarto.yml.
 # LinkedIn and ResearchGate refuse automated checks, so they were not tested.
 profiles:
   - name: Google Scholar
@@ -84,7 +86,7 @@ description: >-
   and civil society.
 
 # Home, "Areas of expertise" (plan Section 5). The headings are the plan's;
-# each line is a first draft for Thomas to rewrite.
+# the lines were drafted by Claude and approved with Home (11 November 2026).
 # The sixth area was added on 6 November 2026 (decision 14; the 2021 World
 # Development and 2026 International Interactions papers). The second and
 # third lines name "international financial institutions", not the IMF

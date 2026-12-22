@@ -57,7 +57,8 @@ website:
         href: teaching/index.qmd
       - text: CV
         href: cv/index.qmd
-    # Email and the profiles marked "header: true" in data/site.yml.
+    # The email address and the profiles marked "header: true" in data/site.yml.
+    # Quarto cannot read that file here, so a change goes in both.
     right:
       - icon: envelope
         href: "mailto:thomas.stubbs@rhul.ac.uk"

@@ -13,7 +13,8 @@ body-classes: about
 #| include: false
 # The fuller biography (plan Section 5), drafted by Claude on 11 November 2026
 # for Thomas to rewrite: from the old site's About text, the CV
-# (files/cv/Thomas_Stubbs_CV.pdf, saved 10 November 2026), and decision 14
+# (files/cv/Thomas_Stubbs_CV.pdf, saved 10 November 2026; the Director of
+# Undergraduate Education dates from the CV of 19 November), and decision 14
 # as Thomas reframed it on 16 November 2026: three research strands, each
 # named for its question, not for the IMF (health and social protection, with
 # the work on states; climate; crisis finance), each followed by selected work
@@ -25,8 +26,8 @@ body-classes: about
 # IMF Monitor name and address come from data/site.yml; the selected work
 # from Zotero through data/publications.json (R/publications.R). The four
 # organisations under "Policy engagement" are those of decision 13, written
-# out here so the sentence can read "the ... (UNICEF)"; they match
-# data/policy-projects.yml.
+# out here so the sentence can read "the ... (UNICEF)"; Home names the
+# same four.
 source("R/publications.R")
 site <- yaml::read_yaml("data/site.yml")
 aff <- site$affiliations[[1]]
@@ -94,7 +95,7 @@ Alongside my academic research, I undertake commissioned research and advisory w
 
 I have sat on the Editorial Board of *Globalization & Health* since 2026, and am Guest Editor of a special issue of the journal in 2026–27. I have reviewed for more than 40 journals, among them the *American Journal of Sociology*, the *American Political Science Review*, the *Review of International Political Economy*, the *Review of International Organizations*, *Social Science & Medicine*, and *World Development*; for book publishers, among them Cambridge University Press, Oxford University Press, and Routledge; and for the Swiss National Science Foundation and the Wellcome Trust.
 
-At Royal Holloway, I was Director of Undergraduate Education in the School of Law and Social Sciences from 2022 to 2026. In the department, I have been Director of Impact (2021–22), Director of Research (2020–21), Director of External Engagement (2019–20), and Co-Director of the Global Politics and Development Centre (2019–21).
+At Royal Holloway, I was Director of Undergraduate Education in the School of Law and Social Sciences from 2022 to 2025. In the department, I have been Director of Impact (2021–22), Director of Research (2020–21), Director of External Engagement (2019–20), and Co-Director of the Global Politics and Development Centre (2019–21).
 
 ::: cta
 <a class="cta-btn solid" href="../files/cv/Thomas_Stubbs_CV.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download the CV (PDF, `r cv_kb` KB)</a>
