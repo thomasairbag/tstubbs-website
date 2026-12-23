@@ -3,9 +3,15 @@ title: "Teaching"
 # The search-engine description (Stage 6, fix 2, 13 November 2026). Quarto
 # writes description-meta into the page's <meta name="description"> only;
 # unlike description, it is not shown on the page.
-description-meta: "Modules taught by Thomas Stubbs at Royal Holloway (International Political Economy, Global Health Policy), doctoral supervision, and advice for prospective PhD students."
-# Keeps the prose under the section headings to a readable measure
-# (styles/custom.scss, .teaching).
+description-meta: &desc "Modules taught by Thomas Stubbs at Royal Holloway (International Political Economy, Global Health Policy), doctoral supervision, and advice for prospective PhD students."
+# The same text for link previews (Open Graph and Twitter cards): *desc repeats
+# the line named &desc above, so it is typed once (23 December 2026).
+open-graph:
+  description: *desc
+twitter-card:
+  description: *desc
+# Marks the page for its own styles (styles/custom.scss, .teaching): the line
+# under each module's title.
 body-classes: teaching
 ---
 

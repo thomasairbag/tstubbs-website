@@ -3,10 +3,27 @@ title: "About"
 # The search-engine description (Stage 6, fix 2, 13 November 2026). Quarto
 # writes description-meta into the page's <meta name="description"> only;
 # unlike description, it is not shown on the page.
-description-meta: "Biography of Thomas Stubbs, Professor of Global Political Economy at Royal Holloway, University of London: research, policy engagement, and service."
-# Keeps the prose under the section headings to a readable measure
-# (styles/custom.scss, .about).
+description-meta: &desc "Biography of Thomas Stubbs, Professor of Global Political Economy at Royal Holloway, University of London: research, policy engagement, and service."
+# The same text for link previews (Open Graph and Twitter cards): *desc repeats
+# the line named &desc above, so it is typed once (23 December 2026).
+open-graph:
+  description: *desc
+twitter-card:
+  description: *desc
+# Marks the page for its own styles (styles/custom.scss, .about): the larger
+# strand headings and the "On this page" list.
 body-classes: about
+# The "On this page" list (23 December 2026): Quarto's own table of contents,
+# built from the headings below, which marks the section being read. It shows
+# only from 1,200px wide, in the space to the right of the text
+# (styles/custom.scss); narrower screens do not show it.
+toc: true
+toc-depth: 3
+# Shows the three research strands at all times, not only while "Research"
+# is being read.
+toc-expand: true
+toc-title: "On this page"
+toc-location: right
 ---
 
 ```{r}
@@ -44,7 +61,9 @@ My research examines how the global economy is governed, and what that means for
 
 ### Global economic governance, health, and social protection
 
-What do economic policies devised at the global level do to societies and states? With Alexandros Kentikelenis and other colleagues, I have built a dataset of the policy conditions attached to IMF loans over four decades, drawn from the IMF's own archives. With it, we study how austerity and market reforms affect health systems and child health, social protection, poverty, and inequality, and how they reshape states and politics: administrative capacity, taxation, labour rights, corruption, and protest. Our book *A Thousand Cuts* (Oxford University Press, 2023) brings this work together. It finds that although the content of IMF-mandated austerity has changed, the IMF still places a high burden of reform on its borrowers, and that these reforms reduce the availability of social services, widen income inequality, and harm population health. More recent work follows the wave of austerity that came after the Covid-19 pandemic, and what it means for public health. The data are public on the [`r site$imf_monitor$name`](`r site$imf_monitor$url`), which I curate. A Philip Leverhulme Prize, for 2027–28, will support the next stage of this work, on the social consequences of global economic governance.
+What do economic policies devised at the global level do to societies and states? With Alexandros Kentikelenis and other colleagues, I have built a dataset of the policy conditions attached to IMF loans over four decades, drawn from the IMF's own archives. With it, we study how austerity and market reforms affect health systems and child health, social protection, poverty, and inequality, and how they reshape states and politics: administrative capacity, taxation, labour rights, corruption, and protest. Our book *A Thousand Cuts* (Oxford University Press, 2023) brings this work together. It finds that although the content of IMF-mandated austerity has changed, the IMF still places a high burden of reform on its borrowers, and that these reforms reduce the availability of social services, widen income inequality, and harm population health.
+
+More recent work follows the wave of austerity that came after the Covid-19 pandemic, and what it means for public health. The data are public on the [`r site$imf_monitor$name`](`r site$imf_monitor$url`), which I curate. A Philip Leverhulme Prize, for 2027–28, will support the next stage of this work, on the social consequences of global economic governance.
 
 ::: selected-label
 Selected work

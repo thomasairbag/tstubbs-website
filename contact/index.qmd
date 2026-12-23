@@ -3,7 +3,13 @@ title: "Contact"
 # The search-engine description (Stage 6, fix 2, 13 November 2026). Quarto
 # writes description-meta into the page's <meta name="description"> only;
 # unlike description, it is not shown on the page.
-description-meta: "How to contact Thomas Stubbs for commissioned research, advisory work, speaking, media, or academic enquiries: email, postal address, and research profiles."
+description-meta: &desc "How to contact Thomas Stubbs for commissioned research, advisory work, speaking, media, or academic enquiries: email, postal address, and research profiles."
+# The same text for link previews (Open Graph and Twitter cards): *desc repeats
+# the line named &desc above, so it is typed once (23 December 2026).
+open-graph:
+  description: *desc
+twitter-card:
+  description: *desc
 ---
 
 ```{r}

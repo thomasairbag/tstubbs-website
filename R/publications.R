@@ -6,6 +6,7 @@
 # Zotero's APA citation, with the title linked to the DOI or address, buttons
 # for the PDF, DOI or link, and replication data, and any Award, "Commentary",
 # and "Cited in" lines from the item's Extra field (plan Sections 5 and 6).
+# An entry whose only button would be "Link" has none: its title is the link.
 #
 # In a page (pages run from the project folder; execute-dir in _quarto.yml):
 #
@@ -17,7 +18,7 @@
 #   ```
 #
 # Functions
-#   pub_list(sections, root = "../", heading = "h2")
+#   pub_list(sections, root = "../", heading = "h2", jump = FALSE)
 #                                                      entries under year headings
 #   pub_latest(n = 3, root = "")                       the n newest, for Home
 #   pub_keys(keys, root = "../")                       chosen items, for About
@@ -88,12 +89,18 @@ btn <- function(href, icon, label) {
          '" aria-hidden="true"></i> ', label, "</a>")
 }
 
-pub_buttons <- function(x, root) {
+# `title_linked` says whether the citation's title already links to the item's
+# address. A "Link" button standing alone would then only repeat the title's
+# link, as it did on every Media entry, so it is left out (Thomas,
+# 23 December 2026). It stays beside a PDF or replication-data button, and
+# wherever the title could not be linked.
+pub_buttons <- function(x, root, title_linked = FALSE) {
   b <- character()
   if (!is.null(x$pdf)) b <- c(b, btn(paste0(root, x$pdf), "file-earmark-pdf", "PDF"))
+  alone <- is.null(x$pdf) && is.null(x$data)
   if (!is.null(x$doi)) {
     b <- c(b, btn(paste0("https://doi.org/", x$doi), "link-45deg", "DOI"))
-  } else if (!is.null(x$url)) {
+  } else if (!is.null(x$url) && !(alone && title_linked)) {
     b <- c(b, btn(x$url, "box-arrow-up-right", "Link"))
   }
   if (!is.null(x$data)) b <- c(b, btn(x$data, "database", "Replication data"))
@@ -123,10 +130,14 @@ pub_fold <- function(label, lines, class = "pub-fold") {
          paste(lines, collapse = ""), "</ul></details>")
 }
 
-# The documents citing a work, newest first.
-cited_fold <- function(ci, class = "pub-fold") {
+# The documents citing a work, newest first. With `count`, the label gives
+# their number, "Cited in (29)", so a closed fold still shows how widely the
+# work is cited (Thomas, 23 December 2026); Books keeps the plain label, to
+# match its "Praise" and "Reviewed in" folds.
+cited_fold <- function(ci, class = "pub-fold", count = TRUE) {
   ci <- ci[order(-vapply(ci, cited_year, 0L))]
-  pub_fold("Cited in", vapply(ci, cited_item, ""), class)
+  label <- if (count) paste0('Cited in <span class="pub-fold-count">(', length(ci), ")</span>") else "Cited in"
+  pub_fold(label, vapply(ci, cited_item, ""), class)
 }
 
 pub_notes <- function(x) {
@@ -145,8 +156,10 @@ pub_notes <- function(x) {
 }
 
 pub_entry <- function(x, root = "../", notes = TRUE) {
-  paste0('<article class="pub-entry"><p class="pub-cite">', pub_citation(x), "</p>",
-         pub_buttons(x, root), if (notes) pub_notes(x), "</article>")
+  cit <- pub_citation(x)
+  title_linked <- grepl("<a href=", cit, fixed = TRUE)
+  paste0('<article class="pub-entry"><p class="pub-cite">', cit, "</p>",
+         pub_buttons(x, root, title_linked), if (notes) pub_notes(x), "</article>")
 }
 
 pub_items <- function(sections) Filter(function(x) x$section %in% sections, pub_data)
@@ -155,10 +168,16 @@ pub_count <- function(sections) length(pub_items(sections))
 
 # `heading` is the level of the year headings: "h2" where the years are the
 # page's sections (Academic Writing), "h3" where they sit under a section
-# heading (Policy & Advisory, under "Policy reports").
-pub_list <- function(sections, root = "../", heading = "h2") {
+# heading (Policy & Advisory, under "Policy reports"). With `jump`, a row of
+# links to the years comes first, for a long page (Academic Writing; Thomas,
+# 23 December 2026); each links to its year heading's id.
+pub_list <- function(sections, root = "../", heading = "h2", jump = FALSE) {
   items <- pub_items(sections)       # already newest first
   years <- unique(vapply(items, function(x) x$year, ""))
+  if (jump) {
+    emit(paste0('<nav class="pub-jump" aria-label="Jump to a year"><span class="pub-jump-label">Jump to</span>',
+                paste0('<a href="#y', years, '">', years, "</a>", collapse = ""), "</nav>"))
+  }
   emit(vapply(years, function(y) {
     in_year <- Filter(function(x) identical(x$year, y), items)
     paste0('<section class="pub-year" aria-labelledby="y', y, '"><', heading, ' class="pub-year-heading" id="y', y, '">', y,
@@ -223,7 +242,7 @@ book_header <- function(key, publisher = NULL, root = "../") {
 # (.book-fold; Thomas, 11 November 2026).
 book_cited <- function(key) {
   ci <- pub_item(key)$cited_in
-  if (length(ci)) emit(cited_fold(ci, class = "book-fold"))
+  if (length(ci)) emit(cited_fold(ci, class = "book-fold", count = FALSE))
   invisible()
 }
 

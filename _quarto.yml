@@ -16,6 +16,8 @@ project:
     - "files/**"
     # Self-hosted fonts and their licences, referenced from styles/fonts.css.
     - "/fonts/**"
+    # The link-preview picture (website: image, below), which no page shows.
+    - "images/share-card.jpg"
     # Names the custom domain, tstubbs.net, for GitHub Pages (added at
     # cutover, plan Stage 7). Only GitHub Pages reads it.
     - "CNAME"
@@ -34,6 +36,19 @@ website:
   # sitemap, robots.txt, and canonical links are built from it.
   site-url: "https://tstubbs.net/"
   favicon: images/favicon.png
+  # The picture and tags that Bluesky, LinkedIn, X, WhatsApp, and the like use
+  # to show a link to any page of the site as a card (23 December 2026).
+  # R/make-share-card.R draws the picture from data/site.yml and the portrait.
+  # The full address, which changes with site-url: Quarto otherwise looks for
+  # the file inside each page's own folder (/about/images/...). Home and Books
+  # name the picture themselves, since Quarto would pick a book cover there
+  # (any image whose file name contains "cover"). Each page's description
+  # comes from its own front matter.
+  image: "https://tstubbs.net/images/share-card.jpg"
+  image-alt: "Thomas Stubbs, Professor of Global Political Economy at Royal Holloway, University of London"
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   # No search box: the approved design has none, and the site has ten pages.
   search: false
   navbar:
@@ -95,8 +110,10 @@ format:
     # up at every width. (page-layout: custom would do the same but drops the
     # <main> element that the skip link and screen readers need.)
     # Page titles read "Academic Writing | Thomas Stubbs" (plan Section 4).
+    # About's "On this page" list is named by its title, for screen readers.
     template-partials:
       - _includes/metadata.html
+      - _includes/toc.html
     include-in-header:
       # The staging site's noindex tag came off at cutover, with Thomas's
       # approval (plan Stage 7).

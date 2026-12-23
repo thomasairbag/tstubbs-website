@@ -3,7 +3,17 @@ title: "Thomas Stubbs"
 # The search-engine description (Stage 6, fix 2, 13 November 2026). Quarto
 # writes description-meta into the page's <meta name="description"> only;
 # unlike description, it is not shown on the page.
-description-meta: "Thomas Stubbs is Professor of Global Political Economy at Royal Holloway, University of London. He studies global economic governance and its effects on health, social protection, and the climate, and undertakes commissioned research and advisory work for international organisations, governments, and civil society."
+description-meta: &desc "Thomas Stubbs is Professor of Global Political Economy at Royal Holloway, University of London. He studies global economic governance and its effects on health, social protection, and the climate, and undertakes commissioned research and advisory work for international organisations, governments, and civil society."
+# The same text for link previews (Open Graph and Twitter cards): *desc repeats
+# the line named &desc above, so it is typed once (23 December 2026).
+open-graph:
+  description: *desc
+twitter-card:
+  description: *desc
+# The site's link-preview picture, named here because Quarto would otherwise
+# pick the first book cover (_quarto.yml, website: image).
+image: images/share-card.jpg
+image-alt: "Thomas Stubbs, Professor of Global Political Economy at Royal Holloway, University of London"
 # The name is the page's own heading, beside the portrait, as in the approved
 # mock-up, so Quarto's title block is hidden on this page (styles/custom.scss,
 # .home). Without a title, Quarto would move the hero's heading out of the

@@ -4,6 +4,18 @@ One entry per change to the site's pages, design, or set-up, newest first. New p
 
 ## Unreleased
 
+Twelve changes from a review of the site's design and navigation on 23 December 2026.
+
+- Academic Writing: a "Jump to" row of years above the list, and, from 768px wide, each year stays in view beside its entries as they scroll past.
+- Academic Writing and Policy & Advisory: the "Cited in" label gives the number of citing documents, as in "Cited in (29)", so a closed fold shows how widely a work is cited. Books keeps the plain label, beside "Praise" and "Reviewed in".
+- Media: the "Link" button is gone from every entry, since the title is already the link, which makes the page about a fifth shorter. The "Press enquiries" text keeps to the width of prose on the other pages; it ran the full column.
+- Menu bar: each profile icon shows its name on hover and on keyboard focus.
+- Home: the two book titles are oxblood and underlined, like links elsewhere; they were black until hovered.
+- Links in page text are underlined at 60% strength, and in full on hover and keyboard focus.
+- Phones: the PDF, DOI, and other buttons, the "Commentary" and "Cited in" labels, and the "Jump to" years are about 32px high, easier to tap; the buttons were 24px and the labels 20px.
+- CV: the PDF opens in its frame without Chrome's and Edge's strip of page thumbnails.
+- Link previews: every page carries Open Graph and Twitter card tags, so a link shared on Bluesky, LinkedIn, X, WhatsApp, and the like shows a card with the page's title, its description, and a picture (`images/share-card.jpg`, drawn by `R/make-share-card.R`).
+- About: from 1,200px wide, an "On this page" list to the right of the text links to the sections and the three research strands, stays in view, and marks the one being read. The strand headings are larger, and the first strand's text is in two paragraphs.
 - About: Director of Undergraduate Education from 2022 to 2025, as in the CV of 19 November 2026 (the page said 2026).
 
 ## 21 December 2026: "Cited in" folds, and "Commentary"

@@ -70,7 +70,8 @@ footer.footer .nav-footer {
 
 // Quarto's page grid (sidebar, body, and margin columns) is not used: the
 // page is one block in the column. The empty sidebar and margin containers
-// are hidden so they take no space.
+// are hidden so they take no space. The one exception is About from 1,200px,
+// whose margin container holds its "On this page" list (see About, below).
 #quarto-content.page-columns {
   display: block;
   padding-bottom: 3rem;
@@ -168,6 +169,61 @@ footer.footer .nav-footer {
   }
 }
 
+// From 992px each profile icon shows its name on hover and on keyboard focus:
+// the mortarboard for Google Scholar is not self-explanatory (23 December
+// 2026). The label is the icon's own aria-label, so the two cannot differ;
+// Bootstrap Icons draws the glyph in ::before, which leaves ::after free. The
+// last label is set against the right edge so that it stays in the column.
+@include media-breakpoint-up(lg) {
+  .navbar #navbarCollapse .ms-auto .nav-link {
+    position: relative;
+
+    .bi[aria-label]::after {
+      content: attr(aria-label);
+      position: absolute;
+      top: calc(100% + 0.2rem);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      background: $ts-text;
+      color: $ts-page;
+      font-family: $font-family-sans-serif;
+      font-size: 0.8rem;
+      // The icon is an <i> element, which would set the label in italics.
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.1s ease-in;
+    }
+
+    &:hover .bi[aria-label]::after,
+    &:focus-visible .bi[aria-label]::after {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  .navbar #navbarCollapse .ms-auto .nav-item:last-child .bi[aria-label]::after {
+    left: auto;
+    right: 0;
+    transform: none;
+  }
+
+  // The menu bar slides away when the reader scrolls down. A pointer left
+  // over an icon still counts as hovering until it moves, so without this the
+  // label would hang at the top of the window.
+  #quarto-header.headroom--unpinned .navbar #navbarCollapse .ms-auto .nav-link .bi[aria-label]::after {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
 // In the phone and tablet menu (below 992px), the five icons share one line
 // under a hairline, rather than taking a line each below CV (Thomas,
 // 13 November 2026). Each is a 44px square to tap; the first icon's glyph
@@ -245,11 +301,32 @@ h3 {
   font-size: 1.15rem;
 }
 
-// Prose keeps to a readable measure inside the wide column.
+// Prose keeps to a readable measure inside the wide column. Quarto puts the
+// text under a section heading inside a <section>, so the measure applies
+// there too, on every page (it reached only About and Teaching until
+// 23 December 2026, and Media's "Press enquiries" ran the full column).
 #quarto-document-content > p,
 #quarto-document-content > ul,
-#quarto-document-content > ol {
+#quarto-document-content > ol,
+#quarto-document-content section > p,
+#quarto-document-content section > ul,
+#quarto-document-content section > ol {
   max-width: 46rem;
+}
+
+// Links in the page are underlined at 60% of the oxblood, and in full on
+// hover and keyboard focus, so a list of linked titles is less of a wall of
+// underlines (23 December 2026). The underline is what marks a link for a
+// reader who cannot tell oxblood from black, so it is softened, not removed:
+// at 60% it keeps 3.26:1 against the page colour and 3.15:1 against the tint.
+// Buttons carry no underline; the menu bar and footer are not affected.
+#quarto-document-content a {
+  text-decoration-color: rgba($ts-accent, 0.6);
+
+  &:hover,
+  &:focus-visible {
+    text-decoration-color: currentColor;
+  }
 }
 
 .meta {
@@ -279,6 +356,37 @@ h3 {
   margin: 0;
   padding: 0;
   border: 0;
+  // Where a "Jump to" link lands (below): Quarto already allows for the menu
+  // bar's height, and this adds the space under it, so the year arrives where
+  // it then stays.
+  scroll-margin-top: 1rem;
+}
+
+// From 768px, where the year has its own column, it stays in view beside its
+// entries while they scroll past: 2017 and 2022 each run longer than a screen
+// (23 December 2026). 5rem keeps it clear of the menu bar, which slides back
+// in when the reader scrolls up.
+@include media-breakpoint-up(md) {
+  #quarto-document-content .pub-year-heading {
+    position: sticky;
+    top: 5rem;
+    align-self: start;
+  }
+}
+
+// The "Jump to" row of years above a long list (Academic Writing;
+// pub_list(jump = TRUE) in R/publications.R).
+.pub-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.9rem;
+  margin: 1.5rem 0 1.25rem;
+  font-size: 0.95rem;
+}
+
+.pub-jump-label {
+  color: $ts-muted;
 }
 
 .pub-entry {
@@ -367,6 +475,11 @@ h3 {
   }
 }
 
+// The number of citing documents after "Cited in", lighter than the label.
+.pub-fold-count {
+  font-weight: 400;
+}
+
 @include media-breakpoint-down(md) {
   .pub-year {
     grid-template-columns: minmax(0, 1fr);
@@ -374,6 +487,30 @@ h3 {
 
   #quarto-document-content .pub-year-heading {
     margin-bottom: 0.5rem;
+  }
+
+  // Easier to tap on phones: the buttons, the fold labels, and the "Jump to"
+  // years are about 32px high (the buttons were 24px and the labels 20px;
+  // 23 December 2026).
+  .pub-btn {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+
+  .pub-buttons {
+    gap: 0.5rem;
+  }
+
+  .pub-fold summary {
+    padding: 0.375rem 0;
+  }
+
+  .book-fold summary {
+    padding: 0.15rem 0;
+  }
+
+  .pub-jump a {
+    padding: 0.3rem 0;
   }
 }
 
@@ -741,12 +878,12 @@ h3 {
 
   &:hover .home-book-title,
   &:focus-visible .home-book-title {
-    color: $ts-accent;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
+    text-decoration-color: currentColor;
   }
 }
 
+// The title looks like the link it is, oxblood and underlined as links are
+// elsewhere; it was plain black until hovered (23 December 2026).
 .home-book-title {
   display: block;
   font-family: $headings-font-family;
@@ -754,6 +891,10 @@ h3 {
   font-weight: 500;
   line-height: 1.3;
   margin-bottom: 0.25rem;
+  color: $ts-accent;
+  text-decoration: underline;
+  text-decoration-color: rgba($ts-accent, 0.6);
+  text-underline-offset: 3px;
 }
 
 .home-book-meta {
@@ -838,15 +979,7 @@ h3 {
   }
 }
 
-// About (about/index.qmd) and Teaching (teaching/index.qmd). Quarto puts each
-// section's text inside a <section>, which the 46rem measure above does not
-// reach; on these pages of running prose it applies there too.
-.about #quarto-document-content section > p,
-.about #quarto-document-content section > ul,
-.teaching #quarto-document-content section > p,
-.teaching #quarto-document-content section > ul {
-  max-width: 46rem;
-}
+// About (about/index.qmd) and Teaching (teaching/index.qmd).
 
 // Teaching: each module's code, level, and first year sit just under its
 // title, a little smaller than the description.
@@ -858,9 +991,99 @@ h3 {
   margin-bottom: 0.5rem;
 }
 
-// More space above each research strand, which follows a list of entries.
+// The three research strands: more space above each, which follows a list of
+// entries, and a size between the section headings and the text (1.3rem; at
+// the general 1.15rem they were 18px against 17px text; 23 December 2026).
 .about #quarto-document-content h3 {
-  margin-top: 2.25rem;
+  margin-top: 2.5rem;
+  font-size: 1.3rem;
+}
+
+// About's "On this page" list (23 December 2026): Quarto's table of contents
+// (toc: true in about/index.qmd), shown from 1,200px in the space to the right
+// of the text, which the 46rem measure leaves empty. On this page only, the
+// column becomes a grid of the text and a 13rem list; the text keeps 804px,
+// enough for the entries' 50rem. Quarto keeps the list in view while the page
+// scrolls, sets its distance from the top as the menu bar slides away and
+// back (an inline "top"), and marks the section being read. Narrower screens
+// keep the single column and no list.
+@include media-breakpoint-up(xl) {
+  .about #quarto-content.page-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 13rem;
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+
+  .about #quarto-document-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  // The margin starts the list level with the first paragraph; the padding is
+  // the space kept above it once it sticks under the menu bar.
+  .about #quarto-margin-sidebar {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    width: auto;
+    margin: 5rem 0 0;
+    padding: 1rem 0 0;
+  }
+}
+
+// The list's label, set like the "Selected work" labels and without the rule
+// and space of a section heading; then the links, quiet until their section
+// is the one being read.
+.about #TOC #toc-title {
+  font-family: $font-family-sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: $ts-muted;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  border: 0;
+}
+
+.about #TOC ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.about #TOC ul > li > a.nav-link {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  padding: 0.3rem 0 0.3rem 0.75rem;
+  border-left: 1px solid $ts-rule;
+  color: $ts-muted;
+  text-decoration: none;
+
+  &:hover {
+    color: $ts-text;
+  }
+
+  &.active {
+    color: $ts-accent !important;
+    border-left-color: $ts-accent;
+  }
+
+  // As in the menu bar: a solid outline in place of Bootstrap's faint glow.
+  &:focus-visible {
+    outline: 2px solid $ts-accent;
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+}
+
+// The three strands, under "Research".
+.about #TOC ul ul > li > a.nav-link {
+  font-size: 0.85rem;
+  padding-left: 1.5rem;
 }
 
 // The label above each research strand's selected work, which is listed as
